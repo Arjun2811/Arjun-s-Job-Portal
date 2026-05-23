@@ -1,3 +1,4 @@
 node_modules/
 public/Images/
 .DS_Store
+.env

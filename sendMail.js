@@ -8,14 +8,16 @@ const transporter=nodemailer.createTransport({
 
 
 service:"gmail",
-auth:{
-    user:"as9048843@gmail.com",
-    pass:"gnir ujus cwzu erjx"
+auth: {
+    user: process.env.GMAIL_USER,
+    pass: process.env.GMAIL_PASS
 }
+
+
 });
 
 const mailoptions={
-from:"as9048843@gmail.com",
+from:process.env.GMAIL_USER,
 to:`${email}`,
 subject:"Application Submitted",
 text:"Thankyou for submitting the Application"

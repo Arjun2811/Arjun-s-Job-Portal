@@ -12,6 +12,7 @@ import { lastvisit } from "./src/Middlewares/LastVisit.Middleware.js";
 import cookieParser from "cookie-parser";
 import { RecruiterValidation } from "./src/Middlewares/RecruiterValidation.Middleware.js";
 import { ApplicationValidator } from "./src/Middlewares/ApplicantValidation.Middleware.js";
+import 'dotenv/config';
 
 const server=express();
 
